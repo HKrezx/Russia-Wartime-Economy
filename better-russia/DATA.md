@@ -1,0 +1,25 @@
+# Data, dates and permissions
+
+[Required inputs](inputs.csv) lists the exact project-relative paths and SHA-256 fingerprints of the prepared CSV files for the optional refit. [Price release register](price-releases.csv) lists the 21 dated Bank of Russia documents. No source download or replacement data are used by the offline check.
+
+| Series | Source and transformation | Scope |
+|---|---|---|
+| CPI history | [Bank of Russia](https://www.cbr.ru/analytics/dkp/dinamic/). Select issues available at each December origin. Unadjusted national monthly index with previous month equal to 100. | Dated slices from January 2006 through November of each origin year. The 2021 slice uses 14 releases. |
+| Observed CPI | [EMISS 31074 via RuStata](https://rustata.ru/series/s1_mrzs6sdgzuzlzvrv/export.csv), cross-checked against the [national monthly row](https://www.cbr.ru/Content/Document/File/175223/reg_cpd.xlsx). | December 2021 bridge, 48 evaluation months. The earlier series is used only in the historical precision check. The 14 December 2026 snapshot predates a subsequent extra monthly row. |
+| GDP history | Rosstat via [Bank of Russia vintages](https://www.cbr.ru/ec_research/macroeconomic-vintages/). GDP YoY indices in YoY_Q.xlsx, KM18 through KM108. Quarterly anchor ratios in real GDP.xlsx, NSA, EW75 through EW77. | Revised quarterly history from 1999Q1 to 2021Q3. Alternative 2021 archive changes both growth series and initial levels. Dates mark historical periods, without a real-time claim. |
+| Observed GDP | [Rosstat via RuStata](https://rustata.ru/series/s1_r3nrb6weyen355kn/export.csv), 11 December 2026 snapshot in constant 2021 prices. [FRED](https://fred.stlouisfed.org/series/NGDPRNSAXDCRUQ) was a cross-check only. | Unadjusted seasonal quarters. Sum four levels for annual ratios. Observations from 2026 are excluded. |
+| Institutional projections | [IMF Country Report 21/36, Table 2](https://www.imf.org/-/media/files/publications/cr/2021/english/1rusea2021001.pdf#page=37) and [Bank of Russia baseline of October 2021](https://www.cbr.ru/Collection/Collection/File/38986/forecast_211022.pdf). | Compound each set of annual GDP growth and December inflation rates from 2021 = 100. Both endpoints of the Bank of Russia range stop in 2024. The resulting paths and gaps are the author’s calculations. |
+
+The workbook extracts, earlier-vintage prepared slices, provider files and external projection inputs are not bundled. The fingerprints identify the archived exports. A matching series reconstructed with different CSV formatting will not pass the exact file test. Reconstruction from a live link alone is not guaranteed. Consult the data providers’ terms before reusing data.
+
+The paper reports two model families. The season-specific rules use the last four observations per season. Only the regressions change when the start date alone moves. Historical windows overlap. For output, five earlier annual comparisons are observed directly. Seven use bounds allowing rounding by half an index digit. No sampling probability is assigned to these counts.
+
+## Reuse and attribution
+
+The [rights register](RIGHTS.csv) distinguishes the author's work from source material. Keep the following credits and links with any authorized reuse. These sources do not endorse the analysis.
+
+- **International Monetary Fund.** Source: International Monetary Fund, [Russian Federation, Country Report 21/36, Table 2](https://www.imf.org/-/media/files/publications/cr/2021/english/1rusea2021001.pdf#page=37). The author compounded the IMF rates to construct annual real GDP and December price paths for 2022–2025 and computed gaps relative to them. See the [IMF terms for statistical data](https://www.imf.org/en/about/copyright-and-terms) for source credit, disclosure of transformations and the permission request for potential commercial reuse.
+- **Bank of Russia.** The author compounded the published endpoints of the [22 October 2021 baseline forecast](https://www.cbr.ru/Collection/Collection/File/38986/forecast_211022.pdf) for 2022–2024. Retain the source links, including the relevant [release links](price-releases.csv). Review the Bank's [reuse conditions](https://www.cbr.ru/about/) and [user agreement](https://www.cbr.ru/user_agreement/) before further distribution, particularly for commercial purposes.
+- **Rosstat and EMISS.** The data table above identifies the releases and intermediaries used. No permission to redistribute RuStata exports or original provider files is offered here.
+
+**What the aggregates reveal.** In [statistics.json](results/statistics.json), dividing the observed index relative to 2021 (`price_relative` or `gdp_relative`) by the corresponding `external` ratio yields the cumulative forecast index. Successive ratios of that index recover annual projection rates up to rounding. [Table 4](paper/README.md#table-4) reports the author's comparisons. The [calculation](code/derive.py#L88-L92) makes the transformation explicit. Check the source terms for these recoverable values as well as for the original series.

@@ -1,0 +1,39 @@
+table,row,geography,id,term,scale,route
+1,1,Russia,B01,2,registered,models/replay.py
+1,2,Russia,B01,2,iqr,models/replay.py
+2,1,Russia,B01,2,registered,models/replay.py
+2,2,Russia,C_native_0,2,registered,models/replay.py
+2,3,Russia,C_native_1,2,registered,models/replay.py
+2,4,Russia,C_native_2,2,registered,models/replay.py
+2,5,Russia,PR_nzz_net_km2_exact_provider_b_native,2,registered,local NZZ
+2,6,Russia,PR_war_mapper_net_km2_provider_a_native,2,registered,optional/maps.py
+2,7,Russia,PR_war_mapper_net_km2_provider_b_native,2,registered,local War Mapper
+2,8,Russia,B03,2,registered,models/replay.py
+2,9,Russia,D_native_L123,5,registered,models/replay.py
+2,10,Russia,R_ucdp_final_event_count_native,2,registered,models/replay.py
+3,1,Russia,S_industrial_yoy_pct_native,2,registered,full archive
+3,2,Russia,S_real_wage_proxy_native,2,registered,full archive
+3,3,Russia,S_ilo_unemployment_native,2,registered,full archive
+3,4,Russia,W01,2,registered,full archive
+3,5,Russia,W02,2,registered,full archive
+3,6,Russia,W02_SEAS,2,registered,full archive
+3,7,Russia,W02_REG,2,registered,full archive
+4,1,Moscow,B01,2,registered,models/replay.py
+4,2,Moscow,C_native_0,2,registered,models/replay.py
+4,3,Moscow,C_native_2,2,registered,models/replay.py
+4,4,Moscow,PR_nzz_net_km2_exact_provider_b_native,2,registered,local NZZ
+4,5,Moscow,PR_war_mapper_net_km2_provider_a_native,2,registered,optional/maps.py
+4,6,Moscow,PR_war_mapper_net_km2_provider_b_native,2,registered,local War Mapper
+4,7,Moscow,B03,2,registered,models/replay.py
+4,8,Moscow,D_native_L123,5,registered,models/replay.py
+4,9,Moscow,R_territory_gross_native,2,registered,models/replay.py
+4,10,Moscow,R_ucdp_final_event_count_native,2,registered,models/replay.py
+5,1,Moscow,S_gasoline_cpi_native,2,registered,full archive
+5,2,Moscow,S_food_cpi_native,2,registered,full archive
+5,3,Moscow,S_services_cpi_native,2,registered,full archive
+5,4,Moscow,S_industrial_yoy_pct_native,2,registered,full archive
+5,5,Moscow,S_manufacturing_yoy_pct_native,2,registered,full archive
+5,6,Moscow,S_real_wage_proxy_native,2,registered,full archive
+5,7,Moscow,W02,2,registered,full archive
+5,8,Moscow,W02_SEAS,2,registered,full archive
+5,9,Moscow,W02_REG,2,registered,full archive

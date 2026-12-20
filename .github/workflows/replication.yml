@@ -1,0 +1,47 @@
+name: Replication
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: Offline replication (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: python3
+          - os: windows-latest
+            python: python
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Record platform and Python version
+        run: ${{ matrix.python }} -I -S -B -c "import platform, sys; print(platform.platform(), sys.version)"
+      - name: Check both studies and replay bundled results
+        run: ${{ matrix.python }} -I -S -B verify.py --strict --tables
+      - name: Test the R interface with synthetic inputs when R is available
+        shell: pwsh
+        run: |
+          if ($IsWindows -and !(Get-Command Rscript -ErrorAction SilentlyContinue)) {
+            $r = Get-ChildItem "$env:ProgramFiles\R\R-*\bin\Rscript.exe" -ErrorAction SilentlyContinue |
+              Sort-Object FullName -Descending | Select-Object -First 1
+            if ($r) { $env:Path = "$($r.DirectoryName);$env:Path" }
+          }
+          if (Get-Command Rscript -ErrorAction SilentlyContinue) {
+            Rscript --version
+            ${{ matrix.python }} -I -S -B better-russia/refit.py --self-test
+            if ($LASTEXITCODE -ne 0) { exit 1 }
+          } else {
+            Write-Output "SKIP | Optional R interface. No R installation on this runner."
+          }
+      - name: Check the working directory after replication
+        shell: pwsh
+        run: |
+          $changes = git status --porcelain --ignored
+          if ($LASTEXITCODE -ne 0 -or $changes) { throw "Unexpected checkout changes. $changes" }
+          Write-Output "PASS | Clean working directory"

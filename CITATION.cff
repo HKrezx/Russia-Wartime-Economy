@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the working papers you used from docs/papers.bib. Include the commit and the replication route."
+type: software
+title: "From Battlefield to Economy and Better Russia: Replication materials"
+authors:
+  - family-names: Garkavtsev
+    given-names: Kirill
+repository-code: "https://github.com/HKrezx/Russia-Wartime-Economy"
+keywords:
+  - Russia
+  - Moscow
+  - inflation
+  - real GDP
+  - economic forecasting
+  - replication

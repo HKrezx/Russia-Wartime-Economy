@@ -1,0 +1,113 @@
+id,moscow,note
+B00,estimated,
+B01,estimated,
+B02,estimated,
+B03,estimated,
+B04,estimated,
+CH_brent,estimated,
+CH_fx_usd_observed_month,estimated,
+CH_key_rate_observed_month,estimated,
+CH_minfin_expenditure,estimated,
+C_diff_0,estimated,
+C_diff_1,estimated,
+C_diff_2,estimated,
+C_native_0,estimated,
+C_native_1,estimated,
+C_native_2,estimated,
+D_diff_L1,estimated,
+D_diff_L123,estimated,
+D_native_L1,estimated,
+D_native_L123,estimated,
+F_FUTURE_diff,estimated,
+F_FUTURE_native,estimated,
+K_crea_crude,common,National or international outcome shared across geographies
+K_crea_fossil_usd_bn,common,National or international outcome shared across geographies
+K_fx_usd_observed_month,common,National or international outcome shared across geographies
+K_imoex_month_return_candidate,common,National or international outcome shared across geographies
+K_key_rate_observed_month,common,National or international outcome shared across geographies
+K_urals_brent_discount,common,National or international outcome shared across geographies
+L_diff_none_h0,estimated,
+L_diff_none_h1,estimated,
+L_diff_none_h2,estimated,
+L_diff_none_h3,estimated,
+L_diff_oil_fx_h0,estimated,
+L_diff_oil_fx_h1,estimated,
+L_diff_oil_fx_h2,estimated,
+L_diff_oil_fx_h3,estimated,
+L_native_none_h0,estimated,
+L_native_none_h1,estimated,
+L_native_none_h2,estimated,
+L_native_none_h3,estimated,
+L_native_oil_fx_h0,estimated,
+L_native_oil_fx_h1,estimated,
+L_native_oil_fx_h2,estimated,
+L_native_oil_fx_h3,estimated,
+PR_nzz_net_km2_exact_provider_a_diff,estimated,
+PR_nzz_net_km2_exact_provider_a_native,estimated,
+PR_nzz_net_km2_exact_provider_b_diff,estimated,
+PR_nzz_net_km2_exact_provider_b_native,estimated,
+PR_war_mapper_net_km2_provider_a_diff,estimated,
+PR_war_mapper_net_km2_provider_a_native,estimated,
+PR_war_mapper_net_km2_provider_b_diff,estimated,
+PR_war_mapper_net_km2_provider_b_native,estimated,
+R_AR2_diff,estimated,
+R_AR2_native,estimated,
+R_L0_diff,estimated,
+R_L0_native,estimated,
+R_L2_diff,estimated,
+R_L2_native,estimated,
+R_L3_diff,estimated,
+R_L3_native,estimated,
+R_MATCH_AR1_diff,estimated,
+R_MATCH_AR1_native,estimated,
+R_MATCH_L1_0_diff,estimated,
+R_MATCH_L1_0_native,estimated,
+R_MATCH_L1_2_diff,estimated,
+R_MATCH_L1_2_native,estimated,
+R_MATCH_L1_3_diff,estimated,
+R_MATCH_L1_3_native,estimated,
+R_MATCH_NET_territory_gross_diff,estimated,
+R_MATCH_NET_territory_gross_native,estimated,
+R_MATCH_NET_ucdp_final_event_count_diff,estimated,
+R_MATCH_NET_ucdp_final_event_count_native,estimated,
+R_POST2022_diff,estimated,
+R_POST2022_native,estimated,
+R_SEASON_diff,estimated,
+R_SEASON_native,estimated,
+R_territory_gross_diff,estimated,
+R_territory_gross_native,estimated,
+R_ucdp_final_event_count_diff,estimated,
+R_ucdp_final_event_count_native,estimated,
+S_eu_trade_exports_diff,national,National trade or federal accounts
+S_eu_trade_exports_native,national,National trade or federal accounts
+S_eu_trade_imports_diff,national,National trade or federal accounts
+S_eu_trade_imports_native,national,National trade or federal accounts
+S_expected_inflation_diff,unavailable,No aligned monthly city series
+S_expected_inflation_native,unavailable,No aligned monthly city series
+S_food_cpi_diff,estimated,
+S_food_cpi_native,estimated,
+S_gasoline_cpi_diff,estimated,
+S_gasoline_cpi_native,estimated,
+S_ilo_unemployment_diff,unavailable,16 quarterly observations only on the matched city series
+S_ilo_unemployment_native,unavailable,16 quarterly observations only on the matched city series
+S_industrial_yoy_pct_diff,estimated,
+S_industrial_yoy_pct_native,estimated,
+S_manufacturing_yoy_pct_diff,estimated,
+S_manufacturing_yoy_pct_native,estimated,
+S_minfin_expenditure_diff,national,National trade or federal accounts
+S_minfin_expenditure_native,national,National trade or federal accounts
+S_minfin_oilgas_diff,national,National trade or federal accounts
+S_minfin_oilgas_native,national,National trade or federal accounts
+S_real_wage_proxy_diff,estimated,City uses the published real wage index instead of the national proxy
+S_real_wage_proxy_native,estimated,City uses the published real wage index instead of the national proxy
+S_services_cpi_diff,estimated,
+S_services_cpi_native,estimated,
+W01,unavailable,No aligned weekly city headline CPI
+W01_APR,unavailable,No aligned weekly city headline CPI
+W01_MON,unavailable,No aligned weekly city headline CPI
+W01_SEAS,unavailable,No aligned weekly city headline CPI
+W01_STATE,unavailable,No aligned weekly city headline CPI
+W02,estimated,City registration calendar assumed to match national dates
+W02_INDEX,unavailable,Weekly prices available but separate city index missing
+W02_REG,estimated,City registration calendar assumed to match national dates
+W02_SEAS,estimated,City registration calendar assumed to match national dates

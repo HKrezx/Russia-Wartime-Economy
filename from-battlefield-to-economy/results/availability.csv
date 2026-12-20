@@ -1,0 +1,213 @@
+geography,id,term,route
+Russia,B00,1,models/replay.py
+Russia,B01,2,models/replay.py
+Russia,B02,1,models/replay.py
+Russia,B03,2,models/replay.py
+Russia,B04,1,models/replay.py
+Russia,C_native_0,2,models/replay.py
+Russia,C_native_1,2,models/replay.py
+Russia,C_native_2,2,models/replay.py
+Russia,C_diff_0,2,models/replay.py
+Russia,C_diff_1,2,models/replay.py
+Russia,C_diff_2,2,models/replay.py
+Russia,D_native_L1,2,models/replay.py
+Russia,D_native_L123,2,models/replay.py
+Russia,D_native_L123,3,models/replay.py
+Russia,D_native_L123,4,models/replay.py
+Russia,D_native_L123,5,models/replay.py
+Russia,D_diff_L1,2,models/replay.py
+Russia,D_diff_L123,2,models/replay.py
+Russia,D_diff_L123,3,models/replay.py
+Russia,D_diff_L123,4,models/replay.py
+Russia,D_diff_L123,5,models/replay.py
+Russia,L_native_none_h0,2,models/replay.py
+Russia,L_native_none_h1,2,models/replay.py
+Russia,L_native_none_h2,2,models/replay.py
+Russia,L_native_none_h3,2,models/replay.py
+Russia,L_native_oil_fx_h0,2,models/replay.py
+Russia,L_native_oil_fx_h1,2,models/replay.py
+Russia,L_native_oil_fx_h2,2,models/replay.py
+Russia,L_native_oil_fx_h3,2,models/replay.py
+Russia,L_diff_none_h0,2,models/replay.py
+Russia,L_diff_none_h1,2,models/replay.py
+Russia,L_diff_none_h2,2,models/replay.py
+Russia,L_diff_none_h3,2,models/replay.py
+Russia,L_diff_oil_fx_h0,2,models/replay.py
+Russia,L_diff_oil_fx_h1,2,models/replay.py
+Russia,L_diff_oil_fx_h2,2,models/replay.py
+Russia,L_diff_oil_fx_h3,2,models/replay.py
+Russia,S_gasoline_cpi_native,2,full archive
+Russia,S_gasoline_cpi_diff,2,full archive
+Russia,S_food_cpi_native,2,full archive
+Russia,S_food_cpi_diff,2,full archive
+Russia,S_services_cpi_native,2,full archive
+Russia,S_services_cpi_diff,2,full archive
+Russia,S_industrial_yoy_pct_native,2,full archive
+Russia,S_industrial_yoy_pct_diff,2,full archive
+Russia,S_manufacturing_yoy_pct_native,2,full archive
+Russia,S_manufacturing_yoy_pct_diff,2,full archive
+Russia,S_real_wage_proxy_native,2,full archive
+Russia,S_real_wage_proxy_diff,2,full archive
+Russia,S_ilo_unemployment_native,2,full archive
+Russia,S_ilo_unemployment_diff,2,full archive
+Russia,S_minfin_oilgas_native,2,full archive
+Russia,S_minfin_oilgas_diff,2,full archive
+Russia,S_minfin_expenditure_native,2,full archive
+Russia,S_minfin_expenditure_diff,2,full archive
+Russia,S_expected_inflation_native,2,models/replay.py
+Russia,S_expected_inflation_diff,2,models/replay.py
+Russia,S_eu_trade_imports_native,2,models/replay.py
+Russia,S_eu_trade_imports_diff,2,models/replay.py
+Russia,S_eu_trade_exports_native,2,models/replay.py
+Russia,S_eu_trade_exports_diff,2,models/replay.py
+Russia,K_fx_usd_observed_month,2,models/replay.py
+Russia,K_key_rate_observed_month,2,models/replay.py
+Russia,K_urals_brent_discount,2,full archive
+Russia,K_crea_crude,2,full archive
+Russia,K_crea_fossil_usd_bn,2,full archive
+Russia,K_imoex_month_return_candidate,2,local IMOEX
+Russia,CH_brent,2,models/replay.py
+Russia,CH_fx_usd_observed_month,2,models/replay.py
+Russia,CH_key_rate_observed_month,2,models/replay.py
+Russia,CH_minfin_expenditure,2,full archive
+Russia,W01,2,full archive
+Russia,W01_APR,2,full archive
+Russia,W01_MON,2,full archive
+Russia,W01_STATE,2,full archive
+Russia,W01_SEAS,2,full archive
+Russia,W02,2,full archive
+Russia,W02_REG,2,full archive
+Russia,W02_INDEX,2,full archive
+Russia,W02_SEAS,2,full archive
+Russia,R_ucdp_final_event_count_native,2,models/replay.py
+Russia,R_MATCH_NET_ucdp_final_event_count_native,2,models/replay.py
+Russia,R_ucdp_final_event_count_diff,2,models/replay.py
+Russia,R_MATCH_NET_ucdp_final_event_count_diff,2,models/replay.py
+Russia,R_territory_gross_native,2,models/replay.py
+Russia,R_MATCH_NET_territory_gross_native,2,models/replay.py
+Russia,R_territory_gross_diff,2,models/replay.py
+Russia,R_MATCH_NET_territory_gross_diff,2,models/replay.py
+Russia,PR_nzz_net_km2_exact_provider_a_native,2,optional/maps.py
+Russia,PR_nzz_net_km2_exact_provider_b_native,2,local NZZ
+Russia,PR_nzz_net_km2_exact_provider_a_diff,2,optional/maps.py
+Russia,PR_nzz_net_km2_exact_provider_b_diff,2,local NZZ
+Russia,PR_war_mapper_net_km2_provider_a_native,2,optional/maps.py
+Russia,PR_war_mapper_net_km2_provider_b_native,2,local War Mapper
+Russia,PR_war_mapper_net_km2_provider_a_diff,2,optional/maps.py
+Russia,PR_war_mapper_net_km2_provider_b_diff,2,local War Mapper
+Russia,R_L0_native,2,models/replay.py
+Russia,R_MATCH_L1_0_native,2,models/replay.py
+Russia,R_L2_native,2,models/replay.py
+Russia,R_MATCH_L1_2_native,2,models/replay.py
+Russia,R_L3_native,2,models/replay.py
+Russia,R_MATCH_L1_3_native,2,models/replay.py
+Russia,R_AR2_native,3,models/replay.py
+Russia,R_MATCH_AR1_native,2,models/replay.py
+Russia,R_SEASON_native,2,full archive
+Russia,R_POST2022_native,2,models/replay.py
+Russia,R_L0_diff,2,models/replay.py
+Russia,R_MATCH_L1_0_diff,2,models/replay.py
+Russia,R_L2_diff,2,models/replay.py
+Russia,R_MATCH_L1_2_diff,2,models/replay.py
+Russia,R_L3_diff,2,models/replay.py
+Russia,R_MATCH_L1_3_diff,2,models/replay.py
+Russia,R_AR2_diff,3,models/replay.py
+Russia,R_MATCH_AR1_diff,2,models/replay.py
+Russia,R_SEASON_diff,2,full archive
+Russia,R_POST2022_diff,2,models/replay.py
+Russia,F_FUTURE_native,2,models/replay.py
+Russia,F_FUTURE_diff,2,models/replay.py
+Moscow,B00,1,models/replay.py
+Moscow,B01,2,models/replay.py
+Moscow,B02,1,models/replay.py
+Moscow,B03,2,models/replay.py
+Moscow,B04,1,models/replay.py
+Moscow,C_native_0,2,models/replay.py
+Moscow,C_native_1,2,models/replay.py
+Moscow,C_native_2,2,models/replay.py
+Moscow,C_diff_0,2,models/replay.py
+Moscow,C_diff_1,2,models/replay.py
+Moscow,C_diff_2,2,models/replay.py
+Moscow,D_native_L1,2,models/replay.py
+Moscow,D_native_L123,2,models/replay.py
+Moscow,D_native_L123,3,models/replay.py
+Moscow,D_native_L123,4,models/replay.py
+Moscow,D_native_L123,5,models/replay.py
+Moscow,D_diff_L1,2,models/replay.py
+Moscow,D_diff_L123,2,models/replay.py
+Moscow,D_diff_L123,3,models/replay.py
+Moscow,D_diff_L123,4,models/replay.py
+Moscow,D_diff_L123,5,models/replay.py
+Moscow,L_native_none_h0,2,models/replay.py
+Moscow,L_native_none_h1,2,models/replay.py
+Moscow,L_native_none_h2,2,models/replay.py
+Moscow,L_native_none_h3,2,models/replay.py
+Moscow,L_native_oil_fx_h0,2,models/replay.py
+Moscow,L_native_oil_fx_h1,2,models/replay.py
+Moscow,L_native_oil_fx_h2,2,models/replay.py
+Moscow,L_native_oil_fx_h3,2,models/replay.py
+Moscow,L_diff_none_h0,2,models/replay.py
+Moscow,L_diff_none_h1,2,models/replay.py
+Moscow,L_diff_none_h2,2,models/replay.py
+Moscow,L_diff_none_h3,2,models/replay.py
+Moscow,L_diff_oil_fx_h0,2,models/replay.py
+Moscow,L_diff_oil_fx_h1,2,models/replay.py
+Moscow,L_diff_oil_fx_h2,2,models/replay.py
+Moscow,L_diff_oil_fx_h3,2,models/replay.py
+Moscow,CH_brent,2,models/replay.py
+Moscow,CH_fx_usd_observed_month,2,models/replay.py
+Moscow,CH_key_rate_observed_month,2,models/replay.py
+Moscow,CH_minfin_expenditure,2,full archive
+Moscow,R_ucdp_final_event_count_native,2,models/replay.py
+Moscow,R_MATCH_NET_ucdp_final_event_count_native,2,models/replay.py
+Moscow,R_ucdp_final_event_count_diff,2,models/replay.py
+Moscow,R_MATCH_NET_ucdp_final_event_count_diff,2,models/replay.py
+Moscow,R_territory_gross_native,2,models/replay.py
+Moscow,R_MATCH_NET_territory_gross_native,2,models/replay.py
+Moscow,R_territory_gross_diff,2,models/replay.py
+Moscow,R_MATCH_NET_territory_gross_diff,2,models/replay.py
+Moscow,PR_nzz_net_km2_exact_provider_a_native,2,optional/maps.py
+Moscow,PR_nzz_net_km2_exact_provider_b_native,2,local NZZ
+Moscow,PR_nzz_net_km2_exact_provider_a_diff,2,optional/maps.py
+Moscow,PR_nzz_net_km2_exact_provider_b_diff,2,local NZZ
+Moscow,PR_war_mapper_net_km2_provider_a_native,2,optional/maps.py
+Moscow,PR_war_mapper_net_km2_provider_b_native,2,local War Mapper
+Moscow,PR_war_mapper_net_km2_provider_a_diff,2,optional/maps.py
+Moscow,PR_war_mapper_net_km2_provider_b_diff,2,local War Mapper
+Moscow,R_L0_native,2,models/replay.py
+Moscow,R_MATCH_L1_0_native,2,models/replay.py
+Moscow,R_L2_native,2,models/replay.py
+Moscow,R_MATCH_L1_2_native,2,models/replay.py
+Moscow,R_L3_native,2,models/replay.py
+Moscow,R_MATCH_L1_3_native,2,models/replay.py
+Moscow,R_AR2_native,3,models/replay.py
+Moscow,R_MATCH_AR1_native,2,models/replay.py
+Moscow,R_SEASON_native,2,full archive
+Moscow,R_POST2022_native,2,models/replay.py
+Moscow,R_L0_diff,2,models/replay.py
+Moscow,R_MATCH_L1_0_diff,2,models/replay.py
+Moscow,R_L2_diff,2,models/replay.py
+Moscow,R_MATCH_L1_2_diff,2,models/replay.py
+Moscow,R_L3_diff,2,models/replay.py
+Moscow,R_MATCH_L1_3_diff,2,models/replay.py
+Moscow,R_AR2_diff,3,models/replay.py
+Moscow,R_MATCH_AR1_diff,2,models/replay.py
+Moscow,R_SEASON_diff,2,full archive
+Moscow,R_POST2022_diff,2,models/replay.py
+Moscow,F_FUTURE_native,2,models/replay.py
+Moscow,F_FUTURE_diff,2,models/replay.py
+Moscow,S_gasoline_cpi_native,2,full archive
+Moscow,S_gasoline_cpi_diff,2,full archive
+Moscow,S_food_cpi_native,2,full archive
+Moscow,S_food_cpi_diff,2,full archive
+Moscow,S_services_cpi_native,2,full archive
+Moscow,S_services_cpi_diff,2,full archive
+Moscow,S_manufacturing_yoy_pct_native,2,full archive
+Moscow,S_manufacturing_yoy_pct_diff,2,full archive
+Moscow,W02,2,full archive
+Moscow,W02_REG,2,full archive
+Moscow,W02_SEAS,2,full archive
+Moscow,S_industrial_yoy_pct_native,2,full archive
+Moscow,S_industrial_yoy_pct_diff,2,full archive
+Moscow,S_real_wage_proxy_native,2,full archive
+Moscow,S_real_wage_proxy_diff,2,full archive

@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+raw/
+private/
+*.key
+*.pem
+~$*
+.env
+.env.*
+imoex_data.json
+daily.csv
+ukraine-monthly.csv
+FBTE_Split_v1.4/
+*.xlsx
+*.xls
+*.parquet
+
+# Local inputs and owner-only reproductions
+*_PRIVATE*/
+*_PRIVATE*.zip
+private-kit/
+03_Coordination/
+*.bundle
+*.patch
+*.log
+*.Rhistory
+*.RData
+Thumbs.db
+/raw-data/
+/data/
+/input/
+/results/
+/Better Russia/
+/BR-*/

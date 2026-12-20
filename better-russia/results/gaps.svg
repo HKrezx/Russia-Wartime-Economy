@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title description">
+<title id="title">Observed levels relative to four projections in 2025</title>
+<desc id="description">Percentage difference from forecast with 2021 set to 100. Prices exceeded all four projections. Output exceeded both seasonal projections and fell below both regression projections.</desc>
+<rect width="1000" height="340" fill="#f7f9fb" rx="12"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#192d41">
+<text x="26" y="39" text-anchor="start" font-size="19" font-weight="700" fill="#192d41">Gap from forecast</text>
+<text x="26" y="65" text-anchor="start" font-size="16" font-weight="400" fill="#506179">2021 = 100</text>
+<text x="26" y="132" text-anchor="start" font-size="18" font-weight="400" fill="#192d41">Seasonal mean</text>
+<text x="26" y="182" text-anchor="start" font-size="18" font-weight="400" fill="#192d41">Seasonal median</text>
+<text x="26" y="232" text-anchor="start" font-size="18" font-weight="400" fill="#192d41">Ridge</text>
+<text x="26" y="282" text-anchor="start" font-size="18" font-weight="400" fill="#192d41">Huber</text>
+<text x="205" y="39" text-anchor="start" font-size="21" font-weight="700" fill="#00736a">Consumer prices</text>
+<text x="205" y="65" text-anchor="start" font-size="16" font-weight="400" fill="#506179">December 2025</text>
+<line x1="205" y1="97" x2="205" y2="298" stroke="#d6dfe8" stroke-width="1.25"/>
+<text x="205" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">−10%</text>
+<line x1="305" y1="97" x2="305" y2="298" stroke="#728296" stroke-width="1.25"/>
+<text x="305" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">0%</text>
+<line x1="405" y1="97" x2="405" y2="298" stroke="#d6dfe8" stroke-width="1.25"/>
+<text x="405" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">10%</text>
+<line x1="505" y1="97" x2="505" y2="298" stroke="#d6dfe8" stroke-width="1.25"/>
+<text x="505" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">20%</text>
+<line x1="305" y1="126" x2="447.68" y2="126" stroke="#00736a" stroke-width="5"/>
+<circle cx="447.68" cy="126" r="6" fill="#00736a"/>
+<text x="580" y="132" text-anchor="end" font-size="17" font-weight="700" fill="#00736a">+14.27%</text>
+<line x1="305" y1="176" x2="467.77" y2="176" stroke="#00736a" stroke-width="5"/>
+<circle cx="467.77" cy="176" r="6" fill="#00736a"/>
+<text x="580" y="182" text-anchor="end" font-size="17" font-weight="700" fill="#00736a">+16.28%</text>
+<line x1="305" y1="226" x2="329.81" y2="226" stroke="#00736a" stroke-width="5"/>
+<circle cx="329.81" cy="226" r="6" fill="#00736a"/>
+<text x="580" y="232" text-anchor="end" font-size="17" font-weight="700" fill="#00736a">+2.48%</text>
+<line x1="305" y1="276" x2="400.74" y2="276" stroke="#00736a" stroke-width="5"/>
+<circle cx="400.74" cy="276" r="6" fill="#00736a"/>
+<text x="580" y="282" text-anchor="end" font-size="17" font-weight="700" fill="#00736a">+9.57%</text>
+<text x="603" y="39" text-anchor="start" font-size="21" font-weight="700" fill="#345692">Real GDP</text>
+<text x="603" y="65" text-anchor="start" font-size="16" font-weight="400" fill="#506179">Annual 2025</text>
+<line x1="603" y1="97" x2="603" y2="298" stroke="#d6dfe8" stroke-width="1.25"/>
+<text x="603" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">−10%</text>
+<line x1="703" y1="97" x2="703" y2="298" stroke="#728296" stroke-width="1.25"/>
+<text x="703" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">0%</text>
+<line x1="803" y1="97" x2="803" y2="298" stroke="#d6dfe8" stroke-width="1.25"/>
+<text x="803" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">10%</text>
+<line x1="903" y1="97" x2="903" y2="298" stroke="#d6dfe8" stroke-width="1.25"/>
+<text x="903" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#425873">20%</text>
+<line x1="703" y1="126" x2="720.04" y2="126" stroke="#345692" stroke-width="5"/>
+<circle cx="720.04" cy="126" r="6" fill="#345692"/>
+<text x="978" y="132" text-anchor="end" font-size="17" font-weight="700" fill="#345692">+1.70%</text>
+<line x1="703" y1="176" x2="703.90" y2="176" stroke="#345692" stroke-width="5"/>
+<circle cx="703.90" cy="176" r="6" fill="#345692"/>
+<text x="978" y="182" text-anchor="end" font-size="17" font-weight="700" fill="#345692">+0.09%</text>
+<line x1="703" y1="226" x2="653.65" y2="226" stroke="#345692" stroke-width="5"/>
+<circle cx="653.65" cy="226" r="6" fill="#345692"/>
+<text x="978" y="232" text-anchor="end" font-size="17" font-weight="700" fill="#345692">−4.94%</text>
+<line x1="703" y1="276" x2="623.02" y2="276" stroke="#345692" stroke-width="5"/>
+<circle cx="623.02" cy="276" r="6" fill="#345692"/>
+<text x="978" y="282" text-anchor="end" font-size="17" font-weight="700" fill="#345692">−8.00%</text>
+</g>
+</svg>

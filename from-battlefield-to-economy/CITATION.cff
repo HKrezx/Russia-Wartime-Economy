@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the working paper and identify the replication package version used."
+type: software
+title: "Replication package for From Battlefield to Economy: Territorial Change in Ukraine and Inflation in Russia and Moscow, 2022–2025"
+version: "0.5.0-rc.1"
+authors:
+  - family-names: Garkavtsev
+    given-names: Kirill
+keywords:
+  - territorial control
+  - consumer prices
+  - Russia
+  - Moscow
+  - time series
+preferred-citation:
+  type: unpublished
+  title: "From Battlefield to Economy: Territorial Change in Ukraine and Inflation in Russia and Moscow, 2022–2025"
+  authors:
+    - family-names: Garkavtsev
+      given-names: Kirill
+  year: 2026
+  notes: "Working paper, version 0.5, 19 December 2026."

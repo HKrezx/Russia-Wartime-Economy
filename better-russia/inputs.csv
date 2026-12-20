@@ -1,0 +1,18 @@
+path,target,sha256
+27_M38_5_20261218/vintages.csv,vintages.csv,113a406053535b86b1520a9cce8034d6fdea144cce688a00dc0e3c190532aa92
+Better Russia/BR-003/actual_source/rosstat_const2021.csv,BR-003/actual_source/rosstat_const2021.csv,63917a4fea89662bcbb2b2786af6484ecde46e66cfb403408b5d07d4a1cbac53
+Better Russia/BR-003/reference/cpi_reference.csv,BR-003/reference/cpi_reference.csv,831331519cdcafb20c8639a4358f447db448c93964cbc7a617bb784ac02f3820
+Better Russia/BR-003/reference/isolated/cpi_actual_candidate.csv,BR-003/reference/isolated/cpi_actual_candidate.csv,753f5b545c84bdcb92c181ea9ab78b13c6df416a2109509434b9d10d0a494095
+Better Russia/BR-003/reference/isolated/cpi_bridge.csv,BR-003/reference/isolated/cpi_bridge.csv,901c830062c3514e8400b61d08c9e518f57ff895ca79c00667b62427b96f62ec
+Better Russia/BR-004.1/latest/GDP_Russia_1999_2021.csv,BR-004.1/latest/GDP_Russia_1999_2021.csv,845291340ba46cf423f21c046112ed9abb99aeede94d99680fe87cbe9a83faef
+Better Russia/BR-004.1/latest/basis.csv,BR-004.1/latest/basis.csv,b8b190ccd56a5fec6a05bf1557b3ef3fb4c5b6b35b416d917540b9ca4a1ea899
+Better Russia/BR-004.1/reference_2021/GDP_Russia_1999_2021.csv,BR-004.1/reference_2021/GDP_Russia_1999_2021.csv,2c6622556dc5fa5f82e4dd4286e79c1e36bacf9c455cb90a9f34711d5e69ca9e
+Better Russia/BR-004.1/reference_2021/basis.csv,BR-004.1/reference_2021/basis.csv,960638e57cb0af3cf6b4876ead7175d77c28d6cf1d42d5595812d67d7701e38e
+Better Russia/BR-004/slices/cpi/2010.csv,BR-004/slices/cpi/2010.csv,06fb63a05e6f53064011a1fdce34e6a331fd110c4e8d62539009cee71fab805b
+Better Russia/BR-004/slices/cpi/2011.csv,BR-004/slices/cpi/2011.csv,b915d1c83a5aeb81efc68ce3b618dd3b0be279f7e2053a99c5c20dec44eb5da8
+Better Russia/BR-004/slices/cpi/2012.csv,BR-004/slices/cpi/2012.csv,1344b54af3f8adccb84474a2ba37363cd0d7a7629f4d964a9593abc4490233c0
+Better Russia/BR-004/slices/cpi/2013.csv,BR-004/slices/cpi/2013.csv,19111899edb5c66eb7ad0ba2467192e060399f97f206e60caaa528fcdee0f48c
+Better Russia/BR-004/slices/cpi/2014.csv,BR-004/slices/cpi/2014.csv,e62b969f245dcbe818c031c3c72252fb5cec8f01d9e81f93c59b5e19f88626db
+Better Russia/BR-004/slices/cpi/2015.csv,BR-004/slices/cpi/2015.csv,fb6fc9385ea30fed2100842ad168099f0bd97bbad8cce8d88cad83458d0d0450
+Better Russia/BR-004/slices/cpi/2016.csv,BR-004/slices/cpi/2016.csv,b5f117e98d998cc6357627491b13abaecc476c46b865a527e336873e54209128
+Better Russia/BR-004/slices/cpi/2021.csv,BR-004/slices/cpi/2021.csv,146e51bc4e575550a143b276b33b8547d7e7e62b231231e4456c06a33b9b59db
